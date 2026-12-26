@@ -7,7 +7,7 @@
 ### My Skills & Tools
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=go,nodejs,cs,clion,python,cpp,c,java,linux,vue,git,vscode,docker,ubuntu,blender,androidstudio,flutter,ae,pr,ps,cmake&perline=12" />
+<img src="https://skillicons.dev/icons?i=go,nodejs,cs,clion,python,cpp,c,java,linux,vue,git,vscode,docker,ubuntu,blender,androidstudio,flutter,ae,pr,ps,cmake&perline=21" />
 </div> 
 
 ### Graphs
